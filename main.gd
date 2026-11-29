@@ -1,5 +1,7 @@
 extends PanelContainer
 
+const DEFAULT_APP_ID := "1561749949119467671"
+
 ## Don't make this a constant, godot seems to prevent touching resources marked as const.
 var profile_config_resource := preload("uid://dhg8yctepbdw1")
 
@@ -210,7 +212,10 @@ func update_activity() -> void:
 		
 		return
 	
-	var app_id := app_id_edit.text
+	var app_id := app_id_edit.text.strip_escapes().strip_edges()
+	
+	# This applies the default values for app id.
+	if app_id.is_empty() : app_id = DEFAULT_APP_ID
 	
 	if is_instance_valid(discord_presence):
 		if discord_presence.app_id != app_id:
