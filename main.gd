@@ -212,7 +212,7 @@ func update_activity() -> void:
 		
 		return
 	
-	var app_id := app_id_edit.text
+	var app_id := app_id_edit.text.strip_escapes().strip_edges()
 	
 	# This applies the default values for app id.
 	if app_id.is_empty() : app_id = DEFAULT_APP_ID
