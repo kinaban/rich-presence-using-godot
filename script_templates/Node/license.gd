@@ -1,3 +1,4 @@
+# meta-default: true
 # meta-description: Licensed base template
 
 extends _BASE_
