@@ -1,5 +1,5 @@
 <div align = "center">
-	<img src = "assets/rpug_icon/rpug_icon.png" width = "120" height = "120">
+	<img src = "assets/rpug_icon/rpug_icon.svg" width = "120" height = "120">
 	<h3>Rich Presence Using Godot (RPUG)</h3>
 	A portable Rich Presence app with process detection support and a sensible GUI experience.
 </div>
