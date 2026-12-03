@@ -1,8 +1,6 @@
 # meta-default: true
 # meta-description: Licensed base template
 
-extends _BASE_
-
 """
 Rich Presence Using Godot: A portable Rich Presence application.
 Copyright (C) 2026 Kinaban and contributors
@@ -20,3 +18,5 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program; If not, see <http://www.gnu.org/licenses/>.
 """
+
+extends _BASE_
