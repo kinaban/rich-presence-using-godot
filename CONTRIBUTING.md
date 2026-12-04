@@ -2,7 +2,7 @@
 This document establishes the standard practices to be followed when contributing to "Rich Presence Using Godot".
 
 ## Licensing
-By contributing to this repository, you agree to license your work irrevocably and inline with the project [license](LICENSE).
+By contributing to this repository, you agree to license your work irrevocably under the terms of the project's [license](LICENSE).
 
 A license template is provided for GDScript, which can be accessed by enabling templates and choosing `Node: License` or `Object: License` as shown in Figure 1.
 <div align = "center">
