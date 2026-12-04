@@ -4,7 +4,7 @@ This document establishes the standard practices to be followed when contributin
 ## Licensing
 By contributing to this repository, you agree to license your work irrevocably under the terms of the project's [license](LICENSE).
 
-A license template is provided for GDScript, which can be accessed by enabling templates and choosing `Node: License` or `Object: License` as shown in Figure 1.
+All source files, except for dependencies sourced from third parties such as addons and assets, must contain the provided file license notice verbatim.
 <div align = "center">
 	<img src = "docs/gdscript_template_popup.png">
 	Figure 01. <strong>GDScript Template Popup</strong>
