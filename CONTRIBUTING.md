@@ -40,17 +40,18 @@ along with this program; If not, see <http://www.gnu.org/licenses/>.
 This guideline follows and builds upon [GDScript style guide - v4.7](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_styleguide.html) unless otherwise specified below.
 
 Additional guidelines are included below:<br>
-1. Use static typing wherever possible.<br>
-2. Access nodes using unique names where possible.<br>
-3. Use Guard Clause where it makes sense to minimize nesting, check out [
+1. Use license template as discussed in [Licensing](#licensing) section.
+2. Use static typing wherever possible.<br>
+3. Access nodes using unique names where possible.<br>
+4. Use Guard Clause where it makes sense to minimize nesting, check out [
 Why You Shouldn't Nest Your Code](https://www.youtube.com/watch?v=CFRhGnuXG-4) by `CodeAesthetic` to learn more.<br>
-4. Signals must always connect on their own dedicated function using the Godot's default format of `_on_{NODE_NAME}_{SIGNAL_NAME}`.<br>
-5. Avoid excessive abstraction, only separate code into its own function and script when needed.<br>
-6. Minimize the usage of `class_name` when dealing with node types to avoid polluting add node popup.<br>
-7. Prefer simpler design, and only optimize when needed.<br>
-8. Follow single source of truth where possible.<br>
-9. Only the owner node should have direct access to the nodes it own.<br>
-10. Strictly follow `Call down, signal up` as explained in [Node communication (the right way)](https://kidscancode.org/godot_recipes/4.x/basics/node_communication/index.html) by `KidsCanCode`.<br>
+5. Signals must always connect on their own dedicated function using the Godot's default format of `_on_{NODE_NAME}_{SIGNAL_NAME}`.<br>
+6. Avoid excessive abstraction, only separate code into its own function and script when needed.<br>
+7. Minimize the usage of `class_name` when dealing with node types to avoid polluting add node popup.<br>
+8. Prefer simpler design, and only optimize when needed.<br>
+9. Follow single source of truth where possible.<br>
+10. Only the owner node should have direct access to the nodes it own.<br>
+11. Strictly follow `Call down, signal up` as explained in [Node communication (the right way)](https://kidscancode.org/godot_recipes/4.x/basics/node_communication/index.html) by `KidsCanCode`.<br>
 
 ## Adding Presence Configuration
 To implement a new presence configuration support, follow the steps below:<br>
