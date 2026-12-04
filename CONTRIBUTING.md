@@ -4,7 +4,13 @@ This document establishes the standard practices to be followed when contributin
 ## Licensing
 By contributing to this repository, you agree to license your work irrevocably under the terms of the project's [license](LICENSE).
 
-All source files, except for dependencies sourced from third parties such as addons and assets, must contain the provided file license notice verbatim.
+The project icon located in `assets/rpug_icon` are **All Rights Reserved** by Kinaban™ and are not under the project's [license](LICENSE).
+
+First party contributions are files which are licensed under the project's [license](LICENSE) by default. Contributors who wish to submit their work under a different but compatible license must obtain explicit approval from the maintainers, include their license and keep those files separated from first party files.
+
+Third party contibutrions are work sourced from external projects under a compatible license or submitted under a separate approved license, must be compatible with the project's [license](LICENSE). Third party files must be separated in a dedicated directory such as `addons/` or `assets/` and must include their original license text and other relevant notices.
+
+A license template is provided for GDScript, which can be accessed by enabling templates and selecting `Node: License` or `Object: License` as shown in Figure 1.
 <div align = "center">
 	<img src = "docs/gdscript_template_popup.png">
 	Figure 01. <strong>GDScript Template Popup</strong>
