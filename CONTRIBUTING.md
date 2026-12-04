@@ -1,6 +1,15 @@
 # Contributing Guidelines
 This document establishes the standard practices to be followed when contributing to "Rich Presence Using Godot".
 
+## Licensing
+By contributing to this repository, you agree to license your work irrevocably and inline with the project [license](LICENSE).
+
+A license template is provided for GDScript, which can be accessed by enabling templates and choosing `Node: License` or `Object: License` as shown in Figure 1.
+<div align = "center">
+	<img src = "docs/gdscript_template_popup.png">
+	Figure 01. <strong>GDScript Template Popup</strong>
+</div>
+
 ## GDScript Style
 This guideline follows and builds upon [GDScript style guide - v4.7](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_styleguide.html) unless otherwise specified below.
 
