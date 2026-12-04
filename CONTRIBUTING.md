@@ -9,6 +9,26 @@ A license template is provided for GDScript, which can be accessed by enabling t
 	<img src = "docs/gdscript_template_popup.png">
 	Figure 01. <strong>GDScript Template Popup</strong>
 </div>
+<br>
+For programming languages where file template is not provided, you may attach the following license notice at the top of each source file.
+
+```
+Rich Presence Using Godot: A portable Rich Presence application.
+Copyright (C) 2026 Kinaban and contributors
+
+This program is free software; you can redistribute it and/or
+modify it under the terms of the GNU General Public License
+as published by the Free Software Foundation; version 2
+of the License.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program; If not, see <http://www.gnu.org/licenses/>.
+```
 
 ## GDScript Style
 This guideline follows and builds upon [GDScript style guide - v4.7](https://docs.godotengine.org/en/4.7/tutorials/scripting/gdscript/gdscript_styleguide.html) unless otherwise specified below.
