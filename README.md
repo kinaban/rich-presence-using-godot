@@ -41,7 +41,7 @@ Kinaban™ is not affiliated with or endorsed by Godot Foundation. Kinaban™ us
 
 **Rich Presence Using Godot (RPUG)** is the descriptive name of the project and will be referred to as the "Project". The Project's icon, located at [assets/rpug_icon/rpug_icon.svg](assets/rpug_icon/rpug_icon.svg) is **All Rights Reserved** by Kinaban™.
 
-Modified versions of the program are **NOT** permitted to use the Project's [icon](assets/rpug_icon/rpug_icon.svg), and must clearly indicate to end users that the program is modified and is **NOT** affiliated with Kinaban™ and the official Project in any shape or form.
+Modified versions of the program are **NOT** permitted to use the Project's official [icon](assets/rpug_icon/rpug_icon.svg), and must clearly indicate to end users that the program is modified and is **NOT** affiliated with Kinaban™ and the official Project in any shape or form.
 
 You are free to change the program's branding and functionalities within the rights stated in the [license](LICENSE).
 
