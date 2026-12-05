@@ -12,7 +12,7 @@ Third party contibutrions are work sourced from external projects under a compat
 
 A license template is provided for GDScript, which can be accessed by enabling templates and selecting `Node: License` or `Object: License` as shown in Figure 1.
 <div align = "center">
-	<img src = "docs/gdscript_template_popup.png">
+	<img src = "docs/gdscript_template_popup.png"><br>
 	Figure 01. <strong>GDScript Template Popup</strong>
 </div>
 <br>
