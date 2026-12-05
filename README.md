@@ -34,5 +34,16 @@ To help with the development of the project, or if you're just interested with t
 
 To see what we're currently working on, see [RPUG's Kanban](https://github.com/orgs/kinaban/projects/5) to cheer us or something.
 
+## Branding
+**Kinaban™** is a business undertaking and operating identity established under the name "**Kinaban**".
+
+Kinaban™ is not affiliated with or endorsed by Godot Foundation. Kinaban™ uses the GODOT® name and logos under a permissive license granted by the Godot Foundation. For more information, see [GODOT TRADEMARK POLICY AND LICENSE](https://godot.foundation/policies-and-procedures/trademark-policy).
+
+**Rich Presence Using Godot (RPUG)** is the descriptive name of the project and will be referred to as the "Project". The Project's icon, located at [assets/rpug_icon/rpug_icon.svg](assets/rpug_icon/rpug_icon.svg) is **All Rights Reserved** by Kinaban™.
+
+Modified versions of the program are **NOT** permitted to use the Project's [icon](assets/rpug_icon/rpug_icon.svg), and must clearly indicate to end users that the program is modified and is **NOT** affiliated with Kinaban™ and the official Project in any shape or form.
+
+You are free to change the program's branding and functionalities within the rights stated in the [license](LICENSE).
+
 ## Attribution
 This project uses third party dependencies which are under permissive license but may require their license text to be in the final product documentation. See [docs/attribution.md](docs/attribution.md) for more details.
