@@ -30,5 +30,5 @@ bin/*
 !bin/README.md
 !bin/.gdignore
 
-!/tmp/README.md
-/tmp
+tmp/*
+!tmp/README.md
