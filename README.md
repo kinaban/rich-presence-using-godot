@@ -29,6 +29,14 @@ The third step is to configure this app to your liking using the following guide
 8. Start Time (Optional): This option is currently locked to "Current Time" which is when the app detects your target program.
 9. Click enable button to activate your configuration.
 
+## Exporting from Source
+To compile your own copy, you need to first download the repository by clicking the button called `<>Code` near the top right of Github as shown in Figure 1.
+
+<div align = "center">
+	<img src = "docs/download_source.png"><br>
+	Figure 01. <strong>Download Source</strong>
+</div>
+
 ## Contributing and Technical Documentation
 To help with the development of the project, or if you're just interested with the implementation details, check out [CONTRIBUTING.md](CONTRIBUTING.md) to learn more.
 
