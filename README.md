@@ -29,6 +29,33 @@ The third step is to configure this app to your liking using the following guide
 8. Start Time (Optional): This option is currently locked to "Current Time" which is when the app detects your target program.
 9. Click enable button to activate your configuration.
 
+## Exporting from Source
+To compile your own copy, you need to first download the repository by clicking the button called `<>Code` near the top right of Github as shown in Figure 1.
+
+<div align = "center">
+	<img src = "docs/download_source.png"><br>
+	Figure 01. <strong>Download Source</strong>
+</div>
+
+After downloading and extracting from the zipped file, rename the file called `template_export_presets.cfg` to `export_presets.cfg`, this is a preconfigured export template to include things like the licenses, and exclude folders which are not necessary for exporting.
+
+After that, open the project inside Godot using the version specified at the top part of this `README.md` file, beside the `Supported Engine Version` part.
+
+Once opened inside Godot, click on Project button near the top left part of the editor, and then click export as shown in Figure 2.
+
+<div align = "center">
+	<img src = "docs/export_button.png"><br>
+	Figure 02. <strong>Export Button</strong>
+</div>
+
+Finally, Godot will ask you to download export templates if you haven't done yet for that version, and then select your preferred OS from the export selection and click `Export Project` button as shown in Figure 3.
+
+<div align = "center">
+	<img src = "docs/export_popup.png"><br>
+	Figure 03. <strong>Export Popup</strong>
+</div>
+
+
 ## Contributing and Technical Documentation
 To help with the development of the project, or if you're just interested with the implementation details, check out [CONTRIBUTING.md](CONTRIBUTING.md) to learn more.
 
