@@ -45,8 +45,16 @@ Once opened inside Godot, click on Project button near the top left part of the 
 
 <div align = "center">
 	<img src = "docs/export_button.png"><br>
-	Figure 02. <strong>Download Source</strong>
+	Figure 02. <strong>Export Button</strong>
 </div>
+
+Finally, Godot will ask you to download export templates if you haven't done yet for that version, and then select your preferred OS from the export selection and click `Export Project` button as shown in Figure 3.
+
+<div align = "center">
+	<img src = "docs/export_popup.png"><br>
+	Figure 03. <strong>Export Popup</strong>
+</div>
+
 
 ## Contributing and Technical Documentation
 To help with the development of the project, or if you're just interested with the implementation details, check out [CONTRIBUTING.md](CONTRIBUTING.md) to learn more.
