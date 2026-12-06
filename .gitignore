@@ -26,8 +26,9 @@ mono_crash.*.json
 # *.pck
 
 # Kinaban-specific ignores
+bin/*
 !/bin/README.md
 !bin/.gdignore
-/bin
+
 !/tmp/README.md
 /tmp
