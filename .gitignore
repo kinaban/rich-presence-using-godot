@@ -27,6 +27,7 @@ mono_crash.*.json
 
 # Kinaban-specific ignores
 !/bin/README.md
+!bin/.gdignore
 /bin
 !/tmp/README.md
 /tmp
